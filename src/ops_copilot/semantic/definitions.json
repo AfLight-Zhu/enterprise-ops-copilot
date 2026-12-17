@@ -1,0 +1,122 @@
+{
+  "version": "1.0",
+  "time_column": "o.order_date",
+  "metrics": {
+    "paid_amount": {
+      "label": "实付销售额",
+      "description": "有效订单的实付金额之和（取消订单金额为 0），单位：元",
+      "aliases": ["实付销售额", "实付金额", "销售额", "销售金额", "成交额", "GMV", "gmv", "营收"],
+      "table": "orders",
+      "expr": "SUM(o.paid_amount)",
+      "format": "currency"
+    },
+    "refund_amount": {
+      "label": "退款金额",
+      "description": "有效订单的退款金额之和，单位：元",
+      "aliases": ["退款金额", "退款额", "退款总额"],
+      "table": "orders",
+      "expr": "SUM(o.refund_amount)",
+      "format": "currency"
+    },
+    "refund_rate": {
+      "label": "退款率",
+      "description": "退款金额 ÷ 实付销售额（金额口径），结果以百分比展示",
+      "aliases": ["退款率", "退款比例", "退款占比"],
+      "table": "orders",
+      "expr": "SUM(o.refund_amount) / NULLIF(SUM(o.paid_amount), 0)",
+      "format": "percent"
+    },
+    "order_count": {
+      "label": "订单量",
+      "description": "有效订单数（不含已取消订单）",
+      "aliases": ["订单量", "订单数", "订单数量", "单量"],
+      "table": "orders",
+      "expr": "COUNT(DISTINCT CASE WHEN o.status <> 'cancelled' THEN o.order_id END)",
+      "format": "integer"
+    },
+    "avg_order_value": {
+      "label": "客单价",
+      "description": "实付销售额 ÷ 有效订单数，单位：元",
+      "aliases": ["客单价", "平均订单金额", "笔单价"],
+      "table": "orders",
+      "expr": "SUM(o.paid_amount) / NULLIF(COUNT(DISTINCT CASE WHEN o.status <> 'cancelled' THEN o.order_id END), 0)",
+      "format": "currency"
+    },
+    "late_delivery_rate": {
+      "label": "延迟发货率",
+      "description": "实际发货天数晚于承诺发货天数的订单占比",
+      "aliases": ["延迟发货率", "延迟发货比例", "迟发率", "延迟率"],
+      "table": "orders",
+      "expr": "AVG(CASE WHEN o.is_late THEN 1.0 ELSE 0.0 END)",
+      "format": "percent"
+    },
+    "avg_handle_hours": {
+      "label": "平均处理时长",
+      "description": "售后工单平均处理时长，单位：小时",
+      "aliases": ["平均处理时长", "工单处理时长", "平均处理时间", "处理时长"],
+      "table": "tickets",
+      "expr": "AVG(t.handle_hours)",
+      "format": "hours"
+    },
+    "ticket_count": {
+      "label": "工单量",
+      "description": "售后工单数量",
+      "aliases": ["工单量", "工单数", "工单数量"],
+      "table": "tickets",
+      "expr": "COUNT(DISTINCT t.ticket_id)",
+      "format": "integer"
+    },
+    "avg_satisfaction": {
+      "label": "平均满意度",
+      "description": "售后工单用户满意度评分（1-5 分）",
+      "aliases": ["平均满意度", "满意度评分", "满意度"],
+      "table": "tickets",
+      "expr": "AVG(t.satisfaction)",
+      "format": "score"
+    }
+  },
+  "dimensions": {
+    "region": {
+      "label": "区域",
+      "aliases": ["区域", "地区", "大区", "片区"],
+      "exprs": {"orders": "o.region", "tickets": "o.region"},
+      "values": ["华东", "华南", "华北", "华中", "西南", "西北"]
+    },
+    "province": {
+      "label": "省份",
+      "aliases": ["省份", "省"],
+      "exprs": {"orders": "o.province", "tickets": "o.province"},
+      "values": ["上海", "江苏", "浙江", "安徽", "广东", "福建", "广西", "北京", "天津", "河北", "山东", "湖北", "湖南", "河南", "四川", "重庆", "云南", "陕西", "甘肃", "新疆"]
+    },
+    "category": {
+      "label": "品类",
+      "aliases": ["品类", "类目", "商品类别", "商品分类", "分类"],
+      "exprs": {"orders": "o.category", "tickets": "o.category"},
+      "values": ["生鲜", "服饰", "美妆", "数码", "家居", "食品", "母婴", "运动"]
+    },
+    "channel": {
+      "label": "渠道",
+      "aliases": ["渠道"],
+      "exprs": {"orders": "o.channel", "tickets": "o.channel"},
+      "values": ["APP", "小程序", "PC", "门店"]
+    },
+    "order_month": {
+      "label": "月份",
+      "aliases": ["按月", "月度", "各月", "每月", "月份", "趋势"],
+      "exprs": {"orders": "strftime(o.order_date, '%Y-%m')", "tickets": "strftime(o.order_date, '%Y-%m')"},
+      "values": null
+    },
+    "ticket_type": {
+      "label": "工单类型",
+      "aliases": ["工单类型", "工单类别", "工单分类"],
+      "exprs": {"tickets": "t.ticket_type"},
+      "values": ["退货", "换货", "赔付", "投诉", "物流"]
+    },
+    "supplier_id": {
+      "label": "供应商ID",
+      "aliases": ["供应商"],
+      "exprs": {"orders": "o.supplier_id", "tickets": "o.supplier_id"},
+      "values": null
+    }
+  }
+}
