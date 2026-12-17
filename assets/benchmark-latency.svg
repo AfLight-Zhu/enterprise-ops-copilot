@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1172 530" width="1172" height="530" role="img">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1172" height="530" rx="14" fill="#f8fafc"/>
+  <text x="36" y="42" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">千万级数仓基准 · 端到端延迟（ms）</text>
+  <text x="36" y="66" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">10,000,000 订单 / 500,000 工单 · 158.42 MB · 7 类问题 × 3 轮 = 21 次请求 · 错误 0</text>
+  <rect x="36" y="88" width="520" height="250" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="56" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">整体延迟分位</text>
+  <rect x="150" y="138" width="146.53698604886927" height="26" rx="6" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.2"/>
+<text x="306.53698604886927" y="155.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">77.1 ms</text>
+<text x="140" y="155.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="end">avg 平均</text>
+  <rect x="150" y="184" width="157.9611303756782" height="26" rx="6" fill="#6366f1" stroke="#6366f1" stroke-width="1.2"/>
+<text x="317.9611303756782" y="201.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">83.1 ms</text>
+<text x="140" y="201.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="end">p50 中位</text>
+  <rect x="150" y="230" width="255.66512678133242" height="26" rx="6" fill="#b45309" stroke="#b45309" stroke-width="1.2"/>
+<text x="415.66512678133245" y="247.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">134.5 ms</text>
+<text x="140" y="247.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="end">p95 长尾</text>
+  <rect x="150" y="276" width="270.4918032786885" height="26" rx="6" fill="#be123c" stroke="#be123c" stroke-width="1.2"/>
+<text x="430.4918032786885" y="293.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">142.3 ms</text>
+<text x="140" y="293.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="end">max 最大</text>
+  <rect x="576" y="88" width="560" height="250" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="596" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">分路由平均延迟</text>
+  <rect x="760" y="140" width="191.01874359181133" height="28" rx="6" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.2"/>
+<text x="961.0187435918114" y="158.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">110.5 ms</text>
+<text x="750" y="158.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="end">analytics（SQL）</text>
+  <rect x="760" y="194" width="114.34512632051886" height="28" rx="6" fill="#b45309" stroke="#b45309" stroke-width="1.2"/>
+<text x="884.3451263205188" y="212.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">66.2 ms</text>
+<text x="750" y="212.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="end">hybrid（数据+制度）</text>
+  <rect x="760" y="248" width="27.043996175247397" height="28" rx="6" fill="#0d9488" stroke="#0d9488" stroke-width="1.2"/>
+<text x="797.0439961752473" y="266.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">15.7 ms</text>
+<text x="750" y="266.0" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="end">policy（制度问答）</text>
+  <rect x="36" y="356" width="1100" height="120" rx="12" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="56" y="384" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0d9488" text-anchor="start">语义缓存探针（相同问题二次提问）</text>
+  <rect x="56" y="402" width="250" height="30" rx="6" fill="#fda4af" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="66" y="422" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="start">首次 MISS  105.1 ms</text>
+  <rect x="340" y="402" width="26" height="30" rx="6" fill="#0d9488" stroke="#0d9488" stroke-width="1.2"/>
+  <text x="378" y="422" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#0d9488" text-anchor="start">二次 HIT  3.0 ms（命中缓存，second_cached=true）</text>
+  <text x="56" y="458" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">提速约 35.0×；缓存键按 role | regions 隔离，写动作与拒答不入缓存。</text>
+  <text x="36" y="504" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">注：延迟为离线确定性模式（无 LLM 网络调用）；真实 DeepSeek 单轮平均约 1.5 s，见评测记分卡。</text>
+</svg>

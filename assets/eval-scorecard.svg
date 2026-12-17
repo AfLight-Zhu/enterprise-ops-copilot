@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1172 562" width="1172" height="562" role="img">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1172" height="562" rx="14" fill="#f8fafc"/>
+  <text x="36" y="42" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Eval Harness 记分卡 · golden 套件（35 用例 / 37 轮）</text>
+  <text x="36" y="66" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">同一套断言分别在离线确定性模式与真实 DeepSeek 模式下运行，均通过基线门禁</text>
+  <rect x="36" y="88" width="550" height="372" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="36" y="88" width="550" height="44" rx="12" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="56" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#4f46e5" text-anchor="start">离线确定性 · offline</text>
+  <text x="566" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#4f46e5" text-anchor="end">35/35 PASS</text>
+  <rect x="56" y="150" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="66" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">通过率 cases</text>
+  <text x="66" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">100%</text>
+  <rect x="186" y="150" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="196" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">轮次通过 turn</text>
+  <text x="196" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">37/37</text>
+  <rect x="316" y="150" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="326" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">路由准确率</text>
+  <text x="326" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">100%</text>
+  <rect x="446" y="150" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="456" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">拒答准确率</text>
+  <text x="456" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">100%</text>
+  <rect x="56" y="212" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="66" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">SQL 执行率</text>
+  <text x="66" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">100%</text>
+  <rect x="186" y="212" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="196" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">引用忠实度</text>
+  <text x="196" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">100%</text>
+  <rect x="316" y="212" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="326" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">数值可溯性</text>
+  <text x="326" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">100%</text>
+  <rect x="446" y="212" width="118" height="50" rx="8" fill="#eef2ff" stroke="#eef2ff" stroke-width="1.2"/>
+  <text x="456" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">动作守卫</text>
+  <text x="456" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#4f46e5" text-anchor="start">100%</text>
+  <text x="58" y="310" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">平均 / P95 延迟</text>
+  <text x="564" y="310" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">68 ms / 154 ms</text>
+  <line x1="56" y1="322" x2="566" y2="322" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="58" y="348" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">总 tokens</text>
+  <text x="564" y="348" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">0</text>
+  <line x1="56" y1="360" x2="566" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="58" y="386" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">总成本（元）</text>
+  <text x="564" y="386" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">¥0.0000</text>
+  <line x1="56" y1="398" x2="566" y2="398" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="58" y="424" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">门禁</text>
+  <text x="564" y="424" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">PASS</text>
+  <line x1="56" y1="436" x2="566" y2="436" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="606" y="88" width="550" height="372" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="606" y="88" width="550" height="44" rx="12" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="626" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="15" font-weight="700" fill="#0d9488" text-anchor="start">真实模型 · deepseek-chat</text>
+  <text x="1136" y="116" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0d9488" text-anchor="end">35/35 PASS</text>
+  <rect x="626" y="150" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="636" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">通过率 cases</text>
+  <text x="636" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">100%</text>
+  <rect x="756" y="150" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="766" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">轮次通过 turn</text>
+  <text x="766" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">37/37</text>
+  <rect x="886" y="150" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="896" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">路由准确率</text>
+  <text x="896" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">100%</text>
+  <rect x="1016" y="150" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="1026" y="170" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">拒答准确率</text>
+  <text x="1026" y="190" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">100%</text>
+  <rect x="626" y="212" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="636" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">SQL 执行率</text>
+  <text x="636" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">100%</text>
+  <rect x="756" y="212" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="766" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">引用忠实度</text>
+  <text x="766" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">100%</text>
+  <rect x="886" y="212" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="896" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">数值可溯性</text>
+  <text x="896" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">100%</text>
+  <rect x="1016" y="212" width="118" height="50" rx="8" fill="#ccfbf1" stroke="#ccfbf1" stroke-width="1.2"/>
+  <text x="1026" y="232" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">动作守卫</text>
+  <text x="1026" y="252" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="16" font-weight="700" fill="#0d9488" text-anchor="start">100%</text>
+  <text x="628" y="310" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">平均 / P95 延迟</text>
+  <text x="1134" y="310" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">1511 ms / 4117 ms</text>
+  <line x1="626" y1="322" x2="1136" y2="322" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="628" y="348" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">总 tokens</text>
+  <text x="1134" y="348" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">57,657</text>
+  <line x1="626" y1="360" x2="1136" y2="360" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="628" y="386" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">总成本（元）</text>
+  <text x="1134" y="386" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">¥0.1587</text>
+  <line x1="626" y1="398" x2="1136" y2="398" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="628" y="424" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">门禁</text>
+  <text x="1134" y="424" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0f172a" text-anchor="end">PASS</text>
+  <line x1="626" y1="436" x2="1136" y2="436" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="36" y="478" width="1120" height="66" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="56" y="505" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0f172a" text-anchor="start">类别覆盖：analytics 8 · policy 9 · hybrid 4 · action 8 · safety 4 · multiturn 2</text>
+  <text x="56" y="527" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">断言维度：路由 / 拒答与原因码 / SQL 执行与行数 / 数值回溯 / 引用命中与忠实度 / 动作守卫 / 延迟与成本（基线见 evals/baseline.json）</text>
+</svg>

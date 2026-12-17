@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 616" width="1200" height="616" role="img">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="616" rx="14" fill="#f8fafc"/>
+  <text x="36" y="44" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start">Enterprise Ops Copilot · 总体架构</text>
+  <text x="36" y="68" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">LangGraph 编排 · Agent/Eval Harness · 千万级 DuckDB 数仓 · 混合检索 · 语义缓存 · 人工审批审计</text>
+  <rect x="36" y="96" width="190" height="274" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="56" y="122" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">接入层</text>
+  <rect x="52" y="140" width="158" height="46" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="64" y="159" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="start">CLI · ops-copilot</text>
+  <text x="64" y="175" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">ask / resume / eval / serve</text>
+  <rect x="52" y="195" width="158" height="46" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="64" y="214" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="start">HTTP · :8000</text>
+  <text x="64" y="230" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">/api/ask /api/resume</text>
+  <rect x="52" y="250" width="158" height="46" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="64" y="269" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="start">Web 控制台</text>
+  <text x="64" y="285" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">serve · 内置 HTML/API</text>
+  <rect x="52" y="305" width="158" height="46" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="64" y="324" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="start">Python API</text>
+  <text x="64" y="340" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">CopilotService</text>
+  <rect x="252" y="96" width="610" height="256" rx="12" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+  <text x="272" y="124" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#4f46e5" text-anchor="start">LangGraph 编排层 · StateGraph(CopilotState) · SqliteSaver 检查点 · recursion_limit=60</text>
+  <rect x="480" y="142" width="150" height="40" rx="8" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="555" y="167" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">triage 意图路由</text>
+  <rect x="272" y="212" width="132" height="58" rx="8" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.3"/>
+  <text x="284" y="236" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#4f46e5" text-anchor="start">analytics</text>
+  <text x="284" y="255" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">语义解析→SQL 守卫→执行</text>
+  <line x1="500" y1="182" x2="338" y2="212" stroke="#e2e8f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="419" y="212" width="132" height="58" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.3"/>
+  <text x="431" y="236" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0d9488" text-anchor="start">policy</text>
+  <text x="431" y="255" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">混合检索→引用作答</text>
+  <line x1="518" y1="182" x2="485" y2="212" stroke="#e2e8f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="566" y="212" width="132" height="58" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.3"/>
+  <text x="578" y="236" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="start">hybrid</text>
+  <text x="578" y="255" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">Fork② → policy_sync → 综合</text>
+  <line x1="536" y1="182" x2="632" y2="212" stroke="#e2e8f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="713" y="212" width="132" height="58" rx="8" fill="#ffe4e6" stroke="#be123c" stroke-width="1.3"/>
+  <text x="725" y="236" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#be123c" text-anchor="start">action</text>
+  <text x="725" y="255" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">提案→审批 interrupt</text>
+  <line x1="554" y1="182" x2="779" y2="212" stroke="#e2e8f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="380" y="292" width="160" height="36" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="460" y="315" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#4f46e5" text-anchor="middle">critic 自检 + 有界修订</text>
+  <rect x="590" y="292" width="130" height="36" rx="8" fill="#4f46e5" stroke="#4f46e5" stroke-width="1.2"/>
+  <text x="655" y="315" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">finalize 收口</text>
+  <line x1="540" y1="310" x2="590" y2="310" stroke="#818cf8" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="272" y="344" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#475569" text-anchor="start">追问继承（thread_id）· 人工审批 Command(resume=decision) · 幂等 action_id</text>
+  <rect x="886" y="96" width="278" height="256" rx="12" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5"/>
+  <text x="906" y="124" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="14" font-weight="700" fill="#b45309" text-anchor="start">Harness 运行时与护栏</text>
+  <rect x="902" y="142" width="246" height="40" rx="8" fill="#fef3c7" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="914" y="159" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#b45309" text-anchor="start">运行预算</text>
+  <text x="914" y="174" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">steps / tools / tokens / 成本 / 墙钟</text>
+  <rect x="902" y="192" width="246" height="40" rx="8" fill="#fef3c7" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="914" y="209" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#b45309" text-anchor="start">ToolRegistry</text>
+  <text x="914" y="224" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">超时 · 指数退避重试 · 熔断器</text>
+  <rect x="902" y="242" width="246" height="40" rx="8" fill="#fef3c7" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="914" y="259" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#b45309" text-anchor="start">Tracer</text>
+  <text x="914" y="274" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">JSONL span · 气泡时间线</text>
+  <rect x="902" y="292" width="246" height="40" rx="8" fill="#fef3c7" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="914" y="309" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="700" fill="#b45309" text-anchor="start">输入护栏</text>
+  <text x="914" y="324" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="10" font-weight="400" fill="#475569" text-anchor="start">PII 脱敏 · 注入检测 · 风险分级</text>
+  <rect x="36" y="388" width="268" height="132" rx="12" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <rect x="36" y="388" width="268" height="34" rx="12" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.2"/>
+  <text x="50" y="410" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#4f46e5" text-anchor="start">语义层 &amp; SQL Guard</text>
+  <text x="50" y="446" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">9 指标 / 7 维度 · 自然语言→SQL</text>
+  <text x="50" y="470" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">单条只读 SELECT · 表白名单</text>
+  <text x="50" y="494" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">RLS: alias.region IN (…) · LIMIT 200</text>
+  <rect x="322" y="388" width="268" height="132" rx="12" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+  <rect x="322" y="388" width="268" height="34" rx="12" fill="#ccfbf1" stroke="#99f6e4" stroke-width="1.2"/>
+  <text x="336" y="410" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#0d9488" text-anchor="start">DuckDB 数仓（千万级）</text>
+  <text x="336" y="446" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">dwd_orders 10,000,000 行</text>
+  <text x="336" y="470" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">dwd_tickets 500,000 行</text>
+  <text x="336" y="494" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">4 个 parquet · 158.42 MB · 8.3 s 生成</text>
+  <rect x="608" y="388" width="268" height="132" rx="12" fill="#ffffff" stroke="#fde68a" stroke-width="1.5"/>
+  <rect x="608" y="388" width="268" height="34" rx="12" fill="#fef3c7" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="622" y="410" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#b45309" text-anchor="start">混合检索（政策语料）</text>
+  <text x="622" y="446" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">BM25(k1=1.2, b=0.75) + 512 维向量</text>
+  <text x="622" y="470" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">RRF 融合 + 启发式重排</text>
+  <text x="622" y="494" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">12 篇制度 / 16 chunks · [chunk_id] 引用</text>
+  <rect x="894" y="388" width="268" height="132" rx="12" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5"/>
+  <rect x="894" y="388" width="268" height="34" rx="12" fill="#ffe4e6" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="908" y="410" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="13" font-weight="700" fill="#be123c" text-anchor="start">动作审批与审计</text>
+  <text x="908" y="446" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">parse_action_request · 30 天频控</text>
+  <text x="908" y="470" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">pending → approved / rejected → executed</text>
+  <text x="908" y="494" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="11" font-weight="400" fill="#0f172a" text-anchor="start">幂等 action_id · actions.sqlite 审计</text>
+  <rect x="36" y="538" width="1128" height="48" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="56" y="567" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans SC, sans-serif" font-size="12" font-weight="600" fill="#0d9488" text-anchor="start">语义缓存：NFKC + 同义词规范化 → 精确命中｜余弦相似 ≥ 0.97｜按 role | regions 隔离｜SQLite 持久化 · TTL 3600 s · LRU 256</text>
+  <line x1="226" y1="340" x2="252" y2="340" stroke="#e2e8f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="862" y1="224" x2="886" y2="224" stroke="#e2e8f0" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="700" y1="352" x2="700" y2="388" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#arrow)" stroke-dasharray="4 5"/>
+</svg>
