@@ -1,0 +1,33 @@
+# 环境与密钥（.env / .deepseek.env 永不入库）
+.env
+*.env
+!.env.example
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 运行数据（千万级数仓 ~200MB，按需生成，不入库）
+data/warehouse/
+
+# 运行状态：检查点、动作审计库、语义缓存、Trace 轨迹
+data/state/
+
+# IDE / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

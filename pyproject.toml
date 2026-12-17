@@ -1,0 +1,63 @@
+[project]
+name = "enterprise-ops-copilot"
+version = "0.1.0"
+description = "企业级经营分析与售后处置 Agent：LangGraph 编排 + Agent/Eval Harness + 千万级 DuckDB 数仓"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Zhu Guanghui", email = "206798243+AfLight-Zhu@users.noreply.github.com" }]
+keywords = ["langgraph", "agent-harness", "text-to-sql", "duckdb", "rag", "llm-evaluation", "human-in-the-loop"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "pydantic>=2.5,<3",
+    "pydantic-settings>=2.1,<3",
+    "langgraph>=1.0,<2",
+    "langgraph-checkpoint-sqlite>=3.0,<4",
+    "duckdb>=1.1",
+    "sqlglot>=25",
+    "openai>=1.30",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4,<10",
+    "ruff>=0.4",
+    "mypy>=1.8",
+]
+
+[project.scripts]
+ops-copilot = "ops_copilot.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ops_copilot = ["evals/*.json", "semantic/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+src = ["src", "tests", "examples", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B008"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+warn_unused_ignores = true
+files = ["src"]

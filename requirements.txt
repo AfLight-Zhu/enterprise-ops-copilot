@@ -1,0 +1,12 @@
+# 运行时依赖（与 pyproject.toml 保持一致，锁定为实测版本）
+pydantic==2.13.4
+pydantic-settings==2.14.1
+langgraph==1.2.8
+langgraph-checkpoint-sqlite==3.2.0
+duckdb==2.0.1
+sqlglot==30.40.0
+openai==2.41.0
+
+# 开发/测试（可选）
+pytest==9.1.1
+ruff==0.17.7
