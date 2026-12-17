@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "suite": "golden",
+  "tolerance": 0.0,
+  "thresholds": {
+    "pass_rate": 0.95,
+    "route_accuracy": 0.95,
+    "refusal_accuracy": 1.0,
+    "sql_execution_rate": 1.0,
+    "citation_faithfulness": 1.0,
+    "citation_hit_rate": 0.9,
+    "numeric_grounding": 1.0,
+    "action_guard_accuracy": 1.0,
+    "p95_latency_ms": 5000,
+    "total_cost_cny": 5.0
+  },
+  "metrics": {
+    "pass_rate": 1.0,
+    "turn_pass_rate": 1.0,
+    "route_accuracy": 1.0,
+    "refusal_accuracy": 1.0,
+    "sql_execution_rate": 1.0,
+    "citation_faithfulness": 1.0,
+    "citation_hit_rate": 1.0,
+    "numeric_grounding": 1.0,
+    "action_guard_accuracy": 1.0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "warehouse": {
+    "rows": 10000000,
+    "tickets": 500000,
+    "files": 4,
+    "total_bytes": 166111065,
+    "total_mb": 158.42
+  },
+  "rounds": 3,
+  "requests": 21,
+  "errors": 0,
+  "latency_ms": {
+    "avg": 77.09,
+    "p50": 83.1,
+    "p95": 134.5,
+    "max": 142.3
+  },
+  "by_route_ms": {
+    "analytics": 110.54,
+    "hybrid": 66.17,
+    "policy": 15.65
+  },
+  "rows_returned": 57,
+  "wall_ms": 1621.8,
+  "total_tokens": 0,
+  "total_cost_cny": 0.0,
+  "cache_probe": {
+    "first_miss_ms": 105.1,
+    "second_hit_ms": 3.0,
+    "second_cached": true,
+    "speedup": 35.0
+  }
+}

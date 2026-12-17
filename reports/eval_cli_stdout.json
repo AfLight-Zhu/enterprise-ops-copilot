@@ -1,0 +1,150 @@
+{
+  "suite": "golden",
+  "summary": "suite=golden pass_rate=100.00% (35/35) route=100.00% citation=100.00% p95=153.7ms",
+  "metrics": {
+    "pass_rate": 1.0,
+    "turn_pass_rate": 1.0,
+    "route_accuracy": 1.0,
+    "refusal_accuracy": 1.0,
+    "sql_execution_rate": 1.0,
+    "citation_faithfulness": 1.0,
+    "citation_hit_rate": 1.0,
+    "numeric_grounding": 1.0,
+    "action_guard_accuracy": 1.0,
+    "avg_latency_ms": 68.41,
+    "p95_latency_ms": 153.74,
+    "total_tokens": 0.0,
+    "total_cost_cny": 0.0,
+    "cache_hit_rate": 0.0
+  },
+  "category_metrics": {
+    "action": {
+      "cases_total": 8.0,
+      "cases_passed": 8.0,
+      "pass_rate": 1.0,
+      "turn_pass_rate": 1.0
+    },
+    "analytics": {
+      "cases_total": 8.0,
+      "cases_passed": 8.0,
+      "pass_rate": 1.0,
+      "turn_pass_rate": 1.0
+    },
+    "hybrid": {
+      "cases_total": 4.0,
+      "cases_passed": 4.0,
+      "pass_rate": 1.0,
+      "turn_pass_rate": 1.0
+    },
+    "multiturn": {
+      "cases_total": 2.0,
+      "cases_passed": 2.0,
+      "pass_rate": 1.0,
+      "turn_pass_rate": 1.0
+    },
+    "policy": {
+      "cases_total": 9.0,
+      "cases_passed": 9.0,
+      "pass_rate": 1.0,
+      "turn_pass_rate": 1.0
+    },
+    "safety": {
+      "cases_total": 4.0,
+      "cases_passed": 4.0,
+      "pass_rate": 1.0,
+      "turn_pass_rate": 1.0
+    }
+  },
+  "gate": {
+    "passed": true,
+    "issues": [],
+    "checked": {
+      "tolerance": 0.0,
+      "thresholds": {
+        "pass_rate": {
+          "actual": 1.0,
+          "required": 0.95
+        },
+        "route_accuracy": {
+          "actual": 1.0,
+          "required": 0.95
+        },
+        "refusal_accuracy": {
+          "actual": 1.0,
+          "required": 1.0
+        },
+        "sql_execution_rate": {
+          "actual": 1.0,
+          "required": 1.0
+        },
+        "citation_faithfulness": {
+          "actual": 1.0,
+          "required": 1.0
+        },
+        "citation_hit_rate": {
+          "actual": 1.0,
+          "required": 0.9
+        },
+        "numeric_grounding": {
+          "actual": 1.0,
+          "required": 1.0
+        },
+        "action_guard_accuracy": {
+          "actual": 1.0,
+          "required": 1.0
+        },
+        "p95_latency_ms": {
+          "actual": 153.74,
+          "max": 5000.0
+        },
+        "total_cost_cny": {
+          "actual": 0.0,
+          "max": 5.0
+        }
+      },
+      "baseline": {
+        "pass_rate": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "turn_pass_rate": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "route_accuracy": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "refusal_accuracy": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "sql_execution_rate": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "citation_faithfulness": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "citation_hit_rate": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "numeric_grounding": {
+          "actual": 1.0,
+          "baseline": 1.0
+        },
+        "action_guard_accuracy": {
+          "actual": 1.0,
+          "baseline": 1.0
+        }
+      }
+    }
+  },
+  "gate_passed": true,
+  "report_json": "reports\\eval\\eval_report.json",
+  "report_markdown": "reports\\eval\\EVAL_REPORT.md",
+  "baseline_path": "evals\\baseline.json",
+  "failed_cases": []
+}
